@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  margin: auto;
+  max-width: 1100px;
+  overflow: auto;
+  padding: 0 20px;
+}
+
+/* ห้องพัก - โครงร่างและการตอบสนอง */
+.room-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 30px 0;
+  gap: 20px;
+  width: 100%;
+}
+
+.gallery-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.room-card {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 10px;
+  width: 320px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.room-card img {
+  margin: 20px;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.room-info {
+  padding: 10px 10px 10px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.room-info h3 {
+  font-size: 18px;
+  margin: 0 0 6px 0;
+}
+
+.room-info p {
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+.prev-btn, .next-btn {
+  background-color: #ffa500;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.prev-btn:disabled, .next-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* เพิ่มช่องว่างระหว่าง gallery */
+.gallery-wrapper + .gallery-wrapper {
+  margin-top: 20px;
+}
+
+.register-button {
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .room-card {
+    width: 100%;
+  }
+  .room-card img {
+    width: 120px;
+    height: 120px;
+    margin: 16px;
+  }
+}

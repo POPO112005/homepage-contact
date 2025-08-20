@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>On8 Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking-style.css">
+    
+    </head>
+<body>
+    
+    <header>
+        <nav id="navbar">
+            <div class="container">
+                
+                    <a href="index.html">
+                        <img src="img/โลโก้หน้าแรก.png" class="logo-img" alt="On 8 hotel logo">
+                    </a>
+                
+                <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">&#9776;</button>
+                <ul id="nav-menu">
+                    <li><a class="current" href="index.html">Home</a></li>
+                    <li><a href="Roomcustomer.html">Room</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+        
+    <main>
+        <div class="container">
+            <div class="information">
+        <!-- Customer Information -->
+        <div class="form-group-inline">
+            <div>
+                <label for="customer-name">ชื่อ - นามสกุล:</label> 
+                <input type="text" id="customer-name" placeholder="กรอกชื่อ - นามสกุล">
+            </div>
+            <div>
+                <label for="customer-phone">โทรศัพท์:</label>
+                <input type="text" id="customer-phone" placeholder="กรอกเบอร์โทร">
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="customer-email">อีเมล:</label>
+            <input type="email" id="customer-email" placeholder="กรอกอีเมล">
+        </div>
+
+        <!-- Check-in and Check-out Dates -->
+        <div class="form-group-inline">
+            <div>
+                <label for="checkin-date">วันที่เช็คอิน:</label>
+                <input type="date" id="checkin-date">
+            </div>
+
+            <div>
+                <label for="checkout-date">วันที่เช็คเอาท์:</label>
+                <input type="date" id="checkout-date">
+            </div>
+            <!-- Room Selection -->
+            <div class="form-group">
+                <label for="room-type">ประเภทห้อง:</label>
+                <select id="room-type" onchange="updateRoomPreview()">
+                    <option value="" selected disabled>เลือกประเภทห้อง</option>
+                    <option value="Saffron(Premier twin)">Saffron(Premier twin)</option>
+                    <option value="Amber(Delux)">Amber (Delux)</option>
+                    <option value="Saffron(Premier King)">Premier King</option>
+                    <option value="Tamarind (Superior) ">Tamarind</option>
+                </select>
+            </div>
+        </div>
+        <!-- Room Preview -->
+        <div class="form-group room-preview" id="room-preview" style="display:none;"></div>
+
+        <!-- Room and Occupant Count -->
+        <div class="form-group-inline">
+            <div>
+                <label for="num-rooms">จำนวนห้อง:</label>
+                <input type="number" id="num-rooms" value="1" min="1">
+            </div>
+            <div>
+                <label for="num-adults">จำนวนผู้ใหญ่:</label>
+                <input type="number" id="num-adults" value="1" min="1">
+            </div>
+            <div class="form-group">
+                <label for="num-children">จำนวนเด็ก:</label>
+                <input type="number" id="num-children" value="0" min="0">
+            </div>
+        </div>
+       
+         
+       
+        <!-- Booking Buttons -->
+        <div class="buttons">
+            <button onclick="submitBooking()">ทำการจอง</button>
+            <button onclick="cancelBooking()">ยกเลิกการจอง</button>
+            
+        </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="main-footer">
+        <p>Help & Assistance</p>
+        <p>On8 Sukhumvit Nana Bangkok Hotel</p>
+        <p>Nana Skytrain Station, 162 Sukhumvit Road,</p>
+        <p>at Sukhumvit Soi 8, Bangkok 10110</p>
+        <p>Tel: +66 2 254 8866</p>
+        <p>Fax: +66 2 254 4949</p>
+        <p>Whats Apps: +66 9 536 53724</p>
+        <p>Email: enquiry@on8bangkok.com</p>
+    </footer>
+
+    <script src="js/nav.js"></script>
+    <script src="js/booking-script.js"></script>
+</body>
+</html> 

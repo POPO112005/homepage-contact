@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7em;
+}
+
+a {
+    color: #333;
+    text-decoration: none;
+}
+
+h1, h2, h3 {
+    padding-bottom: 20px;
+}
+
+p {
+    margin: 10px 0;
+}
+/*menu bar*/
+.container {
+    margin: auto;
+    max-width: 1100px;
+    overflow: auto;
+    padding: 0 20px;
+}
+
+.text-primary {
+    color: rgb(255, 203, 60);
+}
+
+.lead {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.btn {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    background: #333;
+    padding: 13px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: rgb(255, 203, 60);
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.btn-light {
+    background: #f4f4f4;
+    color: #333;
+}
+
+.bg-dark {
+    background: #333;
+    color: #fff;
+}
+
+.bg-light {
+    background: #f4f4f4;
+    color: #333;
+}
+
+.bg-primary {
+    background: #333;
+    color: rgb(255, 203, 60);
+}
+
+.bg-cool {
+    background: #f0df49;
+}
+
+.clr {
+    clear: both;
+}
+/*menu bar*/
+#navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #333;
+    color: #fff;
+    height: 80px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+#navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    overflow: visible; /* allow dropdown menu to extend */
+}
+
+#navbar a {
+    color: #fff;
+}
+
+#navbar h1 {
+    padding-top: 0;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+#navbar ul li a {
+    display: block;
+    padding: 12px 16px;
+    text-align: center;
+    position: relative;
+}
+
+#navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 8px;
+    height: 2px;
+    background: rgb(255, 203, 60);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+}
+
+#navbar ul li a:hover::after,
+#navbar ul li a.current::after {
+    transform: scaleX(1);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+}
+.logo-img{
+    height: 56px;
+    width: auto;
+    display: block;
+    margin: 0 0 0 10px;
+}
+
+#navbar ul li a:hover,
+#navbar ul li a.current {
+    color: rgb(255, 203, 60);
+}
+
+@media (max-width: 768px) {
+    #navbar {
+        height: auto;
+        
+    }
+    #navbar #nav-menu{
+        display: none;
+        flex-direction: column;
+    }
+    #navbar #nav-menu.open{
+        display: flex;
+    }
+    #navbar .container {
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        height: auto;
+        overflow: visible;
+    }
+    #navbar h1 {
+        display: flex;
+        align-items: center;
+    }
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+        z-index: 1002; /* keep button above menu */
+    }
+    #nav-menu {
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        margin-top: 8px;
+        border-top: 1px solid rgba(255,255,255,0.15);
+        background: #333; /* ensure visible over content */
+        position: relative;
+        z-index: 1001; /* sit above page content */
+      
+    }
+    #nav-menu.open {
+        display: flex;
+    }
+    #navbar ul li a {
+        text-align: left;
+        padding: 14px 0;
+    }
+    #navbar ul li a::after {
+        left: 0;
+        right: 0;
+        bottom: 6px;
+    }
+}
+
+#showcase {
+    background: url('../img/image1.jpg') no-repeat 
+    center center/cover;
+    height: 600px;
+}
+
+#showcase .showcase-content {
+    color: #fff;
+    text-align: center;
+    padding-top: 170px;
+}
+
+#showcase .showcase-content h1 {
+    font-size: 60px;
+    line-height: 1.2em;
+}
+
+#showcase .showcase-content p {
+    padding-bottom: 20px;
+    line-height: 1.7em;
+}
+#home-info {
+    height: 400px;
+}
+
+#home-info .info-img {
+    float: left;
+    width: 50%;
+    background: url('../img/image2.jpg') no-repeat;
+    min-height: 100%;
+}
+
+#home-info .info-content {
+    float: right;
+    width: 50%;
+    height: 100%;
+    text-align: center;
+    padding: 50px 30px;
+    overflow: hidden;
+}
+
+#home-info .info-content p {
+    padding-bottom: 0;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    padding: 0;
+}
+
+.box img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+#contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+#contact-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#contact-form input, 
+#contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px #ddd solid;
+}
+
+#contact-form textarea {
+    height: 200px;
+}
+
+#contact-form .btn {
+    margin-bottom: 20px;
+}
+
+#contact-form input:focus, 
+#contact-form textarea:focus {
+    outline: none;
+    border-color:rgb(141, 139, 125);
+}
+
+.l-heading {
+    font-size: 40px;
+    padding-top: 15px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.boxcontact {
+    float: left;
+    width: 33.3%;
+    padding: 50px;
+    text-align: center;
+}
+
+.boxcontact i {
+    margin-bottom: 10px;
+}
+
+/* Responsive contact layout */
+@media (max-width: 992px) {
+    .boxcontact {
+        width: 50%;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .boxcontact {
+        width: 100%;
+        float: none;
+        padding: 20px;
+    }
+}
+
+#main-footer {
+    text-align: center;
+    background: #444;
+    color: #fff;
+    padding: 20px;
+}
+
+input.error, textarea.error {
+    border-color: red !important;
+}
+
+.confirmation-box {
+    border: 1px solid green;
+    padding: 10px;
+    background-color: #d4edda;
+    color: #155724;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#navbar h1.logo img {
+    height: 56px; /* ปรับขนาดโลโก้ให้พอดีกับแถบนำทาง */
+    vertical-align: middle;
+}
+

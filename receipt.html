@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ใบเสร็จรับเงิน</title>
+    <link rel="stylesheet" href="css/receipt-styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>On8 Hotel</h1>
+        <p>162 ถนน สุขุมวิท 8 Khlong Toei, Khlong Toei, Bangkok 10110</p>
+        <p>เลขที่ผู้เสียภาษี: <span id="tax-id"></span></p>
+        <p>โทร 02-020202020</p>
+    </div>
+    <hr>
+    <div class="content">
+        <p>ใบกำกับภาษีอย่างย่อ/ใบเสร็จรับเงิน</p>
+        <table>
+            <tr>
+                <td>เลขที่การจอง: </td>
+                <td id="booking-reference"></td>
+            </tr>
+            <tr>
+                <td>วันที่ออกใบเสร็จ: </td>
+                <td id="receipt-date"></td>
+            </tr>
+            <tr>
+                <td>ชื่อผู้จอง: </td>
+                <td id="customer-name"></td>
+            </tr>
+            <tr>
+                <td>อีเมล: </td>
+                <td id="customer-email"></td>
+            </tr>
+        </table>
+        <hr>
+        <table>
+            <tbody id="room-details">
+                <!-- Room details will be dynamically inserted here -->
+            </tbody>
+        </table>
+        <hr>
+        <table>
+            <tr>
+                <td>รวมเป็นเงิน</td>
+                <td id="total-amount" style="text-align: right;">0.00</td>
+            </tr>
+            <tr>
+                <td>VAT 7%</td>
+                <td id="vat-amount" style="text-align: right;">0.00</td>
+            </tr>
+            <tr>
+                <td><strong>รวมทั้งสิ้น</strong></td>
+                <td id="final-amount" style="text-align: right;"><strong>0.00</strong></td>
+            </tr>
+        </table>
+    </div>
+    <div class="footer">
+        <p>ขอบคุณที่ใช้บริการ</p>
+    </div>
+
+    <div class="buttons">
+        <button onclick="window.print()">พิมพ์ใบเสร็จ</button>
+        <button onclick="cancelBooking()">ยกเลิก</button>
+    </div>
+    <script src="js/receipt-script.js" defer></script>
+</body>
+</html>

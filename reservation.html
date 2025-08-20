@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ใบเสร็จการจอง</title>
+    <link rel="stylesheet" href="css/reservation-style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="33864-removebg-preview.png" alt="Hotel Logo">
+            <div class="hotel-name">ใบเสร็จการจอง</div>
+        </div>
+    </header>
+   
+    <div class="container">
+        <div class="section">
+            <h2>ข้อมูลลูกค้า</h2>
+            <p>ชื่อ: <span id="customer-name"></span></p>
+            <p>โทรศัพท์: <span id="customer-phone"></span></p>
+            <p>อีเมล: <span id="customer-email"></span></p>
+            <p>เลขที่การจอง: <span id="booking-reference"></span></p>
+        </div>
+
+        <div class="section">
+            <h2>รายละเอียดการจอง</h2>
+            <p>วันที่จอง: <span id="booking-date"></span></p>
+            <p>วันที่เช็คอิน: <span id="checkin-date"></span></p>
+            <p>วันที่เช็คเอาท์: <span id="checkout-date"></span></p>
+            <p>จำนวนผู้เข้าพัก: <span id="num-adults"></span> ผู้ใหญ่, <span id="num-children"></span> เด็ก</p>
+            <h3>ห้องพัก</h3>
+            <div class="room-info">
+                <div class="room-type-container">
+                    <div>ประเภทห้อง:</div>
+                    <div><span id="room-type"></span></div>
+                </div>
+                <div class="num-rooms-container">
+                    <div>จำนวน:</div>
+                    <div><span id="num-rooms"></span> ห้อง</div>
+                </div>
+                <div class="room-price-container">
+                    <div>ราคา/คืน:</div>
+                    <div><span id="room-price"></span></div>
+                </div>
+                <div class="room-nights-container">
+                    <div>จำนวนคืน:</div>
+                    <div><span id="num-nights"></span> คืน</div>
+                </div>
+                <div class="total-price-container">
+                    <div>จำนวนเงิน:</div>
+                    <div><span id="room-total-price"></span></div>
+                </div>
+            </div>
+
+            <h3>รายการอื่นๆ</h3>
+            <div class="item-details-container">
+                <div>รายการ:</div>
+                <div><span id="room-items-details"></span></div>
+                <div>จำนวน:</div>
+                <div><span id="num-items-details"></span></div>
+                <div>ราคา:</div>
+                <div><span id="item-price-details"></span></div>
+                <div>รวม:</div>
+                <div><span id="item-total-price-display"></span></div>
+            </div>
+
+            <hr>
+            <p style="text-align: right;">รวมเป็นเงิน: <span id="final-total-price"></span></p>
+            <p style="text-align: right;">รวม VAT 7%: <span id="vat-amount"></span></p>
+            <p style="text-align: right;">รวมที่ต้องจ่าย: <span id="total-to-pay"></span></p>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <button id="print-receipt" onclick="printReceipt()">พิมพ์ใบเสร็จ</button>
+        </div>
+        <div style="text-align: center; margin-top: 20px;">
+            <button onclick="window.location.href='booking.html'">ย้อนกลับไปหน้า Booking</button>
+        </div>
+    </div>
+    
+    <script src="js/reservation-script.js" defer></script>
+</body>
+</html>
